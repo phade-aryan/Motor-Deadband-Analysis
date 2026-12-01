@@ -7,4 +7,6 @@
 
  In Controller.h new states and parameters are defined for testing deadband.
 
- The deadband_receiver.py files help in retreving data over wifi from robot and also send command through laptopn to robot for start, stop and abort function
+ The deadband_receiver.py files help in retreving data over wifi from robot and also send command through laptopn to robot for start, stop and abort function.
+
+ Measure_data_files contains all test data files retrived through robot tests over wifi.
