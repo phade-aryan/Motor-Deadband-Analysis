@@ -1,1 +1,6 @@
 # Motor-Deadband-Analysis
+ In Controller.cpp 2 new functions were created 
+ a] measureWheelSPeed to count and get encoder counts of both right and left wheel
+ b] testDeadband to test when does both the motors get into sustained motion
+
+ In Controller.h new states and parameters are defined for testing deadband.
